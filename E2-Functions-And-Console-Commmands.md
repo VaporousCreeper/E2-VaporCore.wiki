@@ -1,3 +1,11 @@
+## Console Commands
+| Command | Description | Default |
+| ------------- | ------------- | ------------- |
+| vaporcore_advHintPlayer_enable | Enables/Disables advHintPlayer function | 1 |
+| vaporcore_playLocalSound_enable | Enables/Disables playLocalSound function | 1 |
+
+
+## E2 Functions
 | Function | Description | Inputs Type | Return Type | Version |
 | ------------- | ------------- | ------------- | ------------- |---|
 | canAdvHint | Returns 1 if advHintPlayer function enabled | None | Number | 1.0 |
