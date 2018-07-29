@@ -5,3 +5,5 @@
 | canPlayLocalSound | Returns 1 if advHintPlayer function enabled | None | Number |
 | nearestEntity | Gets the nearest entity from origin pos | V:A | Entity |
 | nearestEntityDistance | Gets the closest distance from origin pos | V:A | Number |
+| findAllByModel | Gets all entitys with same model | S | Array |
+| findAllByClass | Gets the closest distance from origin pos | S | Array |
