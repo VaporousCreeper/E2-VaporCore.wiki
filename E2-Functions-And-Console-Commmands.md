@@ -1,8 +1,8 @@
 ## Console Commands
-| Command | Description | Default | Version |
-| ------------- | ------------- | ------------- |---|
-| vaporcore_advHintPlayer_enable | Enables/Disables advHintPlayer function | 1 | 1.0 |
-| vaporcore_playLocalSound_enable | Enables/Disables playLocalSound function | 1 | 1.0 |
+| Command | Description | Default | Execution Side | Version |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| vaporcore_advHintPlayer_enable | Enables/Disables advHintPlayer function | 1 | Server | 1.0 |
+| vaporcore_playLocalSound_enable | Enables/Disables playLocalSound function | 1 | Server | 1.0 |
 
 
 ## E2 Functions
