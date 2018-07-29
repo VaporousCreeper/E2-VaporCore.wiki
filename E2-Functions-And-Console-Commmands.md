@@ -11,6 +11,7 @@
 | canAdvHint | Returns 1 if advHintPlayer function enabled | None | Number | 1.0 |
 | advHintPlayer | Hints a ply with text with the icon enum (http://wiki.garrysmod.com/page/Enums/NOTIFY use the Decimal) and it prints on the console who it was from | E:SNN | Void | 1.0 |
 | canPlayLocalSound | Returns 1 if advHintPlayer function enabled | None | Number | 1.0 |
+| playLocalSound | Plays a sound that you can only hear | S | Void | 1.0 |
 | nearestEntity | Gets the nearest entity from origin pos | V:A | Entity | 1.0 |
 | nearestEntityDistance | Gets the closest distance from origin pos | V:A | Number | 1.0 |
 | findAllByModel | Gets all entitys with same model | S | Array | 1.0 |
