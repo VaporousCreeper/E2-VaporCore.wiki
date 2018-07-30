@@ -1,12 +1,12 @@
 ## Console Commands
-| Command | Description | Default | Execution Side | Version |
+| Command | Description | Default | Execution Side | Version When Updated |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | vaporcore_advHintPlayer_enable | Enables/Disables advHintPlayer function | 1 | Server | 1.0 |
 | vaporcore_playLocalSound_enable | Enables/Disables playLocalSound function | 1 | Server | 1.0 |
 
 
 ## E2 Functions
-| Function | Description | Inputs Type | Return Type | Version |
+| Function | Description | Inputs Type | Return Type | Version When Updated |
 | ------------- | ------------- | ------------- | ------------- |---|
 | canAdvHint | Returns 1 if advHintPlayer function enabled | None | Number | 1.0 |
 | advHintPlayer | Hints a ply with text with the icon enum (http://wiki.garrysmod.com/page/Enums/NOTIFY use the Decimal) and it prints on the console who it was from | E:SNN | Void | 1.0 |
