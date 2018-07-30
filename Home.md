@@ -1,6 +1,6 @@
 Description
 ---
-It's mainly for people that are a little lazy to make custom functions for themself's
+Useful custom e2 functions that can be used for projects
 
 Abuse Prevention 
 ---
