@@ -14,7 +14,7 @@ Some functions have a log to print the the target's console to just coded for th
 
 
 ## E2 Functions
-| Function | Description | Inputs Type | Return Type | Version When Updated |
+| Function | Description | Takes | Return Type | Version When Updated |
 | ------------- | ------------- | ------------- | ------------- |---|
 | canAdvHint | Returns 1 if advHintPlayer function enabled | None | Number | 1.0 |
 | advHintPlayer | Hints a ply with text with the icon enum (http://wiki.garrysmod.com/page/Enums/NOTIFY use the Decimal) and it prints on the console who it was from | E:SNN | Void | 1.0 |
