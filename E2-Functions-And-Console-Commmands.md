@@ -15,4 +15,4 @@
 | nearestEntity | Gets the nearest entity from origin pos | V:A | Entity | 1.0 |
 | nearestEntityDistance | Gets the closest distance from origin pos | V:A | Number | 1.0 |
 | findAllByModel | Gets all entitys with same model | S | Array | 1.0 |
-| findAllByClass | Gets the closest distance from origin pos | S | Array | 1.0 |
+| findAllByClass | Gets all entitys with same class | S | Array | 1.0 |
