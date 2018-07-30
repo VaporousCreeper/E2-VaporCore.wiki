@@ -25,7 +25,7 @@ Some functions have a log to print the the target's console to just coded for th
 | findAllByModel | Gets all entitys with same model | S | Array or Table | 1.0.1 |
 | findAllByClass | Gets all entitys with same class | S | Array or Table | 1.0.1 |
 
-##Examples
+## Examples
 '
 print(entity():pos():nearestEntity(findAllByClass("player")))
 '
