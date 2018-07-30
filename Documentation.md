@@ -28,5 +28,5 @@ Some functions have a log to print the the target's console to just coded for th
 ## Examples
 `
 print(entity():pos():nearestEntity(findAllByClass("player")))
-`
 Output: PLayer [1] [VaporousCreeper]
+`
