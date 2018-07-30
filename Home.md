@@ -1,4 +1,3 @@
-# VaporCore
 Description
 ---
 It's mainly for people that are a little lazy to make custom functions for themself's
