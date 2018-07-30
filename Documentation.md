@@ -36,7 +36,7 @@ Output: hint the the owner of the chip saying test with error enum and 1 second 
 print(canAdvHint())
 Output: 1
 
-playLocalSound ("test")
+playLocalSound("test")
 Output: plays a sound on the caller that he can only hear
 
 print(entity():pos():nearestEntity(findAllByClass("player")))
