@@ -26,7 +26,7 @@ Some functions have a log to print the the target's console to just coded for th
 | findAllByClass | Gets all entitys with same class | S | Array or Table | 1.0.1 |
 
 ## Examples
-`
+```
 print(entity():pos():nearestEntity(findAllByClass("player")))
 Output: PLayer [1] [VaporousCreeper]
-`
+```
