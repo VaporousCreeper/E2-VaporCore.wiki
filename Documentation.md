@@ -24,3 +24,9 @@ Some functions have a log to print the the target's console to just coded for th
 | nearestEntityDistance | Gets the closest distance from origin pos | V:A | Number | 1.0 |
 | findAllByModel | Gets all entitys with same model | S | Array or Table | 1.0.1 |
 | findAllByClass | Gets all entitys with same class | S | Array or Table | 1.0.1 |
+
+##Examples
+'
+print(entity():pos():nearestEntity(findAllByClass("player")))
+'
+Output: PLayer [1] [VaporousCreeper]
