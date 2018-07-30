@@ -28,5 +28,8 @@ Some functions have a log to print the the target's console to just coded for th
 ## Examples
 ```
 print(entity():pos():nearestEntity(findAllByClass("player")))
+Output: Player [1] [VaporousCreeper]
+
+print(entity():pos():nearestEntityDistance(findAllByClass("player")))
+Output: 6.0917723913
 ```
-Output: PLayer [1] [VaporousCreeper]
