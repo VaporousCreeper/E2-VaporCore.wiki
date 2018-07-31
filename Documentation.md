@@ -28,49 +28,48 @@ Some functions have a log to print the the target's console to just coded for th
 ## Examples
 ```
 print(canAdvHint())
-```
 Output: 1
+```
 It's printing convar's variable `vaporcore_advHintPlayer_enable`
 
 ```
 owner():advHintPlayer("test",1,1)
-```
 Output: 
+```
 It's hinting the the owner of the chip saying test with error enum and 1 second delay
 
 ```
 print(canPlayLocalSound())
-```
 Output: 1
+```
 It's printing convar's variable `vaporcore_playLocalSound_enable`
-
 
 ```
 playLocalSound("test.mp3")
+Output: Plays UI sound "test.mp3"
 ```
-Output: Plays UI sound `test.mp3`
 It's plays a UI sound in this case `test.mp3` that the caller can only hear
 
 ```
 print(entity():pos():nearestEntity(findAllByClass("player")))
-```
 Output: Player [1] [VaporousCreeper]
+```
 Whats it's doing is getting the chip's pos and it's finding the `nearestEntity` in the array/table in that case is a player
 
 ```
 print(entity():pos():nearestEntityDistance(findAllByClass("player")))
-```
 Output: 6.0917723913
+```
 Same thing as nearestEntity but it's outputting the distance
 
 ```
 print(findAllByModel("models/props_borealis/bluebarrel001.mdl"):count())
-```
 Output: 2
+```
 It's counting all entitys that has a model of `models/props_borealis/bluebarrel001.mdl`
 
 ```
 print(findAllByClass("prop_*"):count())
-```
 Output: 6
+```
 It's counting all entitys that has a class that starts off with `prop_`
