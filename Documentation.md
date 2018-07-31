@@ -26,11 +26,9 @@ Some functions have a log to print the the target's console to just coded for th
 | findAllByModel | Gets all entitys with same model | S | Array or Table | 1.0.1 |
 | findAllByClass | Gets all entitys with same class | S | Array or Table | 1.0.1 |
 
-### Develop Version Functions
+### Developer Version Functions
 These functions have steam workshop in them
-| Function | Description | Takes | Return Type | Version When Updated |
-| -------- | -------- | -------- | -------- | -------- |
-| No Dev Functions |
+No Developer E2 functions at the moment 
 
 ## Examples
 ```
