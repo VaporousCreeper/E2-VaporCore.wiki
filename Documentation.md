@@ -29,7 +29,7 @@ Some functions have a log to print the the target's console to just coded for th
 ### Develop Version Functions
 These functions have steam workshop in them
 | Function | Description | Takes | Return Type | Version When Updated |
-|---|
+|-----------------------------------------|
 |No Dev Functions|
 
 ## Examples
