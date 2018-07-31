@@ -28,10 +28,14 @@ Some functions have a log to print the the target's console to just coded for th
 ## Examples
 ```
 print(canAdvHint())
+```
 Output: 1
-
+It's printing convar "vaporcore_advHintPlayer_enable"
+```
 owner():advHintPlayer("test",1,1)
-Output: hint the the owner of the chip saying test with error enum and 1 second delay
+```
+Output: 
+It's hinting the the owner of the chip saying test with error enum and 1 second delay
 
 print(canAdvHint())
 Output: 1
