@@ -28,7 +28,7 @@ Some functions have a log to print the the target's console to just coded for th
 
 ## Developer Version Functions
 These functions have steam workshop in them
-None Developer E2 functions yet
+/None Developer E2 functions yet
 
 ## Examples
 ```
