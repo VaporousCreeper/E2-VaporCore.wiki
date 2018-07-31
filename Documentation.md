@@ -14,7 +14,7 @@ Some functions have a log to print the the target's console to just coded for th
 
 
 ## E2 Functions
-### Steam Workshop Functions
+## Steam Workshop Functions
 | Function | Description | Takes | Return Type | Version When Updated |
 | ------------- | ------------- | ------------- | ------------- |---|
 | canAdvHint | Returns 1 if advHintPlayer function enabled | None | Number | 1.0 |
@@ -26,9 +26,9 @@ Some functions have a log to print the the target's console to just coded for th
 | findAllByModel | Gets all entitys with same model | S | Array or Table | 1.0.1 |
 | findAllByClass | Gets all entitys with same class | S | Array or Table | 1.0.1 |
 
-### Developer Version Functions
+## Developer Version Functions
 These functions have steam workshop in them
-No Developer E2 functions at the moment 
+None Developer E2 functions yet
 
 ## Examples
 ```
