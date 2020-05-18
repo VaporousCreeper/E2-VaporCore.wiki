@@ -23,12 +23,14 @@ Some functions have a log to print the the target's console to just coded for th
 | playLocalSound | Plays a sound that you can only hear | S | Void | 1.0 |
 | nearestEntity | Gets the nearest entity from origin pos | V:A | Entity | 1.0 |
 | nearestEntityDistance | Gets the closest distance from origin pos (Warning: This function is getting deleted in the next update of the steam branch.) | V:A | Number | 1.0 |
-| findAllByModel | Gets all entitys with same model (Note: This function is getting renamed to entitysByModel.) | S | Array or Table | 1.0.1 |
-| findAllByClass | Gets all entitys with same class (Note: This function is getting renamed to entitysByClass.)| S | Array or Table | 1.0.1 |
+| findAllByModel | Gets all entitys with same model (Note: This function is getting renamed to entitysByModel.) | S | Array | 1.0.1 |
+| findAllByClass | Gets all entitys with same class (Note: This function is getting renamed to entitysByClass.)| S | Array | 1.0.1 |
 
 ## Developer Version Functions
 These functions have steam workshop in them
-<br>No Developer E2 functions yet</br>
+| Function | Description | Takes | Return Type | Version When Updated |
+| ------------- | ------------- | ------------- | ------------- |---|
+| playLocalSound | Plays a ui sound that your target can only hear. | void | Entity:String | 1.0.4 |
 
 ## Examples
 ```
