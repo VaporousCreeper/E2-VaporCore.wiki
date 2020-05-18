@@ -6,14 +6,14 @@ Abuse Prevention
 ---
 Some functions have a log to print the the target's console to just coded for the caller(can only target himself) this may change from a future addon/mod
 
-## Console Commands
+# Console Commands
 | Command | Description | Default | Execution Side | Version When Updated |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | vaporcore_advHintPlayer_enable | Enables/Disables advHintPlayer function | 1 | Server | 1.0 |
 | vaporcore_playLocalSound_enable | Enables/Disables playLocalSound function | 1 | Server | 1.0 |
 
 
-## E2 Functions
+# E2 Functions
 ## Steam Workshop Functions
 | Function | Description | Takes | Return Type | Version When Updated |
 | ------------- | ------------- | ------------- | ------------- |---|
@@ -36,7 +36,7 @@ These functions are not in the steam workshop version of the core.
 | timerRepsLeft | Returns the amount of repetitions left of a timer, 0 for infinite and -1 for not existing | S | N | 1.0.3 |
 | timerExists | Checks for a timer's existence | S | N | 1.0.3 |
 
-## Examples
+# Examples
 ```
 print(canAdvHint())
 Output: 1
