@@ -30,7 +30,8 @@ Some functions have a log to print the the target's console to just coded for th
 These functions have steam workshop in them
 | Function | Description | Takes | Return Type | Version When Updated |
 | ------------- | ------------- | ------------- | ------------- |---|
-| playLocalSound | Plays a ui sound that your target can only hear. | void | Entity:String | 1.0.4 |
+| playLocalSound | Plays a ui sound that your target can only hear | Nothing | Entity:String | 1.0.4 |
+| entitys | Returns an array of all existing entitys in the world | Nothing | Array | 1.0.4 |
 
 ## Examples
 ```
