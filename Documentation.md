@@ -17,11 +17,11 @@ Some functions have a log to print the the target's console to just coded for th
 ## Steam Workshop Functions
 | Function | Description | Takes | Return Type | Version When Updated |
 | ------------- | ------------- | ------------- | ------------- |---|
-| canAdvHint | Returns 1 if advHintPlayer function enabled | None | Number | 1.0 |
+| canAdvHint | Returns 1 if advHintPlayer function enabled | Void | N | 1.0 |
 | advHintPlayer | Hints a ply with text with the icon enum (http://wiki.garrysmod.com/page/Enums/NOTIFY use the Decimal) and it prints on the console who it was from | E:SNN | Void | 1.0 |
-| canPlayLocalSound | Returns 1 if advHintPlayer function enabled | None | Number | 1.0 |
+| canPlayLocalSound | Returns 1 if advHintPlayer function enabled | Void | N | 1.0 |
 | playLocalSound | Plays a sound that you can only hear | S | Void | 1.0 |
-| nearestEntity | Gets the nearest entity from origin pos | V:A | Entity | 1.0 |
+| nearestEntity | Gets the nearest entity from origin pos | V:A | E | 1.0 |
 | nearestEntityDistance | Gets the closest distance from origin pos (Warning: This function is getting deleted in the next update of the steam branch.) | V:A | Number | 1.0 |
 | findAllByModel | Gets all entitys with same model (Note: This function is getting renamed to entitysByModel.) | S | Array | 1.0.1 |
 | findAllByClass | Gets all entitys with same class (Note: This function is getting renamed to entitysByClass.)| S | Array | 1.0.1 |
@@ -30,8 +30,11 @@ Some functions have a log to print the the target's console to just coded for th
 These functions have steam workshop in them
 | Function | Description | Takes | Return Type | Version When Updated |
 | ------------- | ------------- | ------------- | ------------- |---|
-| playLocalSound | Plays a ui sound that your target can only hear | Nothing | Entity:String | 1.0.4 |
-| entitys | Returns an array of all existing entitys in the world | Nothing | Array | 1.0.4 |
+| playLocalSound | Plays a ui sound that your target can only hear | Nothing | E:S | 1.0.4 |
+| entitys | Returns an array of all existing entitys in the world | Nothing | A | 1.0.4 |
+| timer | Starts a timer with repetitions, 0 for infinite | Nothing | SNN | 1.0.3 |
+| timerRepsLeft | Returns the amount of repetitions left of a timer, 0 for infinite and -1 for not existing | N | S | 1.0.3 |
+| timerExists | Checks for a timer's existence | N | S | 1.0.3 |
 
 ## Examples
 ```
