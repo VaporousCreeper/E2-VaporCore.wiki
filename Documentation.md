@@ -22,9 +22,9 @@ Some functions have a log to print the the target's console to just coded for th
 | canPlayLocalSound | Returns 1 if advHintPlayer function enabled | None | Number | 1.0 |
 | playLocalSound | Plays a sound that you can only hear | S | Void | 1.0 |
 | nearestEntity | Gets the nearest entity from origin pos | V:A | Entity | 1.0 |
-| nearestEntityDistance | Gets the closest distance from origin pos | V:A | Number | 1.0 |
-| findAllByModel | Gets all entitys with same model | S | Array or Table | 1.0.1 |
-| findAllByClass | Gets all entitys with same class | S | Array or Table | 1.0.1 |
+| nearestEntityDistance | Gets the closest distance from origin pos (Warning: This function is getting deleted in the next update of the steam branch.) | V:A | Number | 1.0 |
+| findAllByModel | Gets all entitys with same model (Note: This function is getting renamed to entitysByModel.) | S | Array or Table | 1.0.1 |
+| findAllByClass | Gets all entitys with same class (Note: This function is getting renamed to entitysByClass.)| S | Array or Table | 1.0.1 |
 
 ## Developer Version Functions
 These functions have steam workshop in them
