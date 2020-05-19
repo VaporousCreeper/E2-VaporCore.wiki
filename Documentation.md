@@ -2,7 +2,7 @@
 Some functions have a log to print the the target's console to show who targeted them. This Doesn't occur when you target yourself.
 
 # Console Commands
-| Command | Description | Default | Execution Side | Version When Updated |
+| Command | Description | Default | Execution Side | Updated |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | vaporcore_advHintPlayer_enable | Enables/Disables advHintPlayer function | 1 | Server | 1.0 |
 | vaporcore_playLocalSound_enable | Enables/Disables playLocalSound function | 1 | Server | 1.0 |
@@ -10,7 +10,7 @@ Some functions have a log to print the the target's console to show who targeted
 
 # E2 Functions
 ## Steam Workshop Functions
-| Function | Description | Takes | Return Type | Version When Updated |
+| Function | Description | Takes | Return | Updated |
 | ------------- | ------------- | ------------- | ------------- |---|
 | canAdvHint | Returns 1 if advHintPlayer function enabled | void | N | 1.0 |
 | advHintPlayer | Hints a ply with text with the icon enum (http://wiki.garrysmod.com/page/Enums/NOTIFY use the Decimal) and it prints on the console who it was from | E:SNN | void | 1.0 |
@@ -23,7 +23,7 @@ Some functions have a log to print the the target's console to show who targeted
 
 ## Developer Version Functions
 These functions are not in the steam workshop version of the core.
-| Function | Description | Takes | Return Type | Version When Updated |
+| Function | Description | Takes | Return | Updated |
 | ------------- | ------------- | ------------- | ------------- |---|
 | playLocalSound | Plays a ui sound that your target can only hear | E:S | Nothing | 1.0.4 |
 | entitys | Returns an array of all existing entitys in the world | A | void | 1.0.4 |
