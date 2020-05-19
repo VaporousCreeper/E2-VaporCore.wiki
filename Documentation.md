@@ -1,6 +1,3 @@
-# Description
-Useful custom e2 functions that can be used for projects
-
 # Abuse Prevention 
 Some functions have a log to print the the target's console to show who targeted them. This Doesn't occur when you target yourself.
 
